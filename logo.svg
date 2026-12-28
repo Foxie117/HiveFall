@@ -1,0 +1,5 @@
+<svg id="logo" role="img" aria-label="HiveFall" viewBox="0 0 768 150" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="silver" x2="0" y2="100%"><stop stop-color="#fffef5"/><stop offset="1" stop-color="#c5d1d1"/></linearGradient><linearGradient id="red" x2="0" y2="100%"><stop stop-color="#ff7536"/><stop offset="1" stop-color="#f33c0c"/></linearGradient><mask id="wear"><rect width="815" height="170" x="-35" fill="white"/><path fill="black" id="grit"/></mask></defs>
+<g transform="translate(30 6) skewX(-11)" mask="url(#wear)">
+<g fill="url(#silver)"><path d="M0 0H35V51H63V0H98V138H63V83H35V138H0Z"/><path d="M108 0H143V138H108Z"/><path d="M152 0H189L205 94L222 0H258L227 138H182Z"/><path d="M266 0H353V30H301V53H345V82H301V108H353V138H266Z"/></g>
+<g fill="url(#red)"><path d="M364 0H454V31H399V56H445V86H399V138H364Z"/><path fill-rule="evenodd" d="M478 0H527L558 138H521L517 114H486L482 138H446ZM501 31L491 85H512Z"/><path d="M568 0H603V107H646V138H568Z"/><path d="M655 0H690V107H742L736 138H655Z"/></g></g></svg>
