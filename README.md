@@ -6,49 +6,88 @@
   <img src="./logo.svg" width="440" alt="HiveFall">
 </p>
 
-<p align="center"><strong>A single-player sci-fi arcade shooter for the browser</strong></p>
+<p align="center"><strong>316 passengers. One last train out of Kepler-9.</strong></p>
 
 <p align="center">
-  <strong><a href="https://github.com/Foxie117/HiveFall/releases/download/v09.0/HiveFall.html">Download HiveFall.html</a></strong> &nbsp;·&nbsp; <a href="https://foxie117.github.io/HiveFall/#lang=en">Play on GitHub Pages (pending launch)</a> &nbsp;·&nbsp; <a href="https://github.com/Foxie117/HiveFall/releases/latest">Downloads</a>
+  <strong><a href="https://github.com/Foxie117/HiveFall/releases/download/v09.0/HiveFall.html">Download HiveFall.html</a></strong> &nbsp;·&nbsp; <a href="https://foxie117.github.io/HiveFall/#lang=en">Play in browser</a> &nbsp;·&nbsp; <a href="https://github.com/Foxie117/HiveFall/releases/latest">Downloads</a>
 </p>
 
-Open **HiveFall.html** in a desktop browser with WebGL. The entire game runs offline. No installation or server required.
+<p align="center">Single-player arcade shooter · 13 chapters · Two endings</p>
 
-## Three short flashes
+Helios Station falls silent. Then the headlights of Train 04 flash three times. Lark, your radio operator, knows who’s at the controls. Her little sister Mira is still alive.
 
-The headlights of the last evacuation train on Kepler-9 blink three times. Lark knows the signal. Her little sister is still alive.
+## Catch the train
 
-You play as **Seven**, a trooper in Major Vega’s rescue squad. Lark is your radio operator. Her sister Mira is stranded at Helios Station with 316 passengers aboard Train 04. The swarm is closing in. You need to get that train moving.
+<p align="center"><img width="100%" src="./media/truck4.gif" alt="Racing through explosions alongside Train 04"></p>
 
-Later, out on the ice, you’ll see those same three flashes again. This time they’re coming from an abandoned station.
+You’re Seven, a trooper in Major Vega’s rescue squad. Take the wheel and race alongside the train. Pick a gap in the wreckage, shoot down incoming fire and keep the swarm off the passenger cars.
 
-## The campaign
+## Get the power back on
 
-Race alongside the train in an armored car, fight your way through the station on foot and restore power with **Spark**, a repair drone its engineer kept off the network. Once the survivors reach orbit, take the controls of a fighter and defend their transport, **Lantern**.
+<p align="center"><img width="100%" src="./media/rifle4.gif" alt="First-person firefight on the station platform"></p>
 
-Over **13 chapters**, HiveFall moves between first-person rail shooting, top-down arcade combat and stealth. In the rain-soaked streets, you’ll have a silenced pistol and a handful of rounds. Out in orbit, you’ll have to steer your way through the wreckage in zero gravity. Who you save and what you uncover can change the ending.
+In the rail shooter sections, the squad moves and you aim. Switch weapons between bursts and save your EMP for the moment the swarm closes in. When the lift goes dark, take remote control of **Spark**, a repair drone small enough to reach the power lines through a maintenance shaft.
 
-| Game | Details |
+After dark, the streets belong to the swarm. You have a silenced pistol and a handful of rounds. Break line of sight and let the patrol pass.
+
+## Bring them home
+
+<p align="center"><img width="100%" src="./media/battle4.gif" alt="Flying through orbital debris above Kepler-9"></p>
+
+The survivors have traded a train for a transport ship. Launch in a fighter and defend **Lantern** above the planet. Beyond the wreckage, an abandoned station is sending a familiar signal. Three short flashes.
+
+## Screenshots
+
+<p align="center">
+<a href="./media/pilot4.jpg"><img width="49%" src="./media/pilot4.jpg" alt="Behind the wheel"></a> <a href="./media/05-drone.png"><img width="49%" src="./media/05-drone.png" alt="Spark in the maintenance shaft"></a><br>
+<a href="./media/magma4.jpg"><img width="49%" src="./media/magma4.jpg" alt="Inside the hive"></a> <a href="./media/ice4.jpg"><img width="49%" src="./media/ice4.jpg" alt="An ambush on the ice"></a><br>
+<a href="./media/nest4.jpg"><img width="49%" src="./media/nest4.jpg" alt="Acid volley"></a> <a href="./media/01-orbit.png"><img width="49%" src="./media/01-orbit.png" alt="Defending Lantern"></a>
+</p>
+
+Select a frame to enlarge it. Animated clips are from the HiveFall trailer.
+
+## Chase a high score
+
+Start a new game with **checkpoints off** and finish on one difficulty. Accurate shots, clean driving and avoiding patrols all count. Five fictional pilots set the opening scores on each of three difficulties. Only your own runs count toward your personal best.
+
+Practice individual chapters or enable checkpoints to play without ranking. **Scores stay in the current browser.** The web and offline editions keep separate records. Clearing browser data can erase them.
+
+## How to play
+
+Open the browser link above or download **HiveFall.html** (224 MiB) and double-click it to play offline. No installation or server required. Wait for shader preparation to finish in the menu.
+
+Voice acting is in English. Choose English or Russian menus and subtitles, then pick the original or tracker soundtrack in Settings.
+
+| In combat | Controls |
 | --- | --- |
-| Story | Two endings, optional rescues and hidden routes |
-| Arcade runs | Three difficulty levels, each with its own leaderboard |
-| Practice | Replay individual chapters or enable checkpoints for an unranked run |
-| Audio | English voice acting with a choice of classic or tracker soundtracks |
-| Languages | English and Russian menus and subtitles |
+| Aim and fire | Mouse · Left click |
+| Reload · Switch weapon | R · Q |
+| Pause · Sound · Full screen | P · M · F |
 
-## Chasing a high score
+## System requirements
 
-Start a new campaign with checkpoints off and finish it in one run. Accuracy, clean driving and slipping past patrols all count.
+Tested in Microsoft Edge on Windows with software rendering. These are estimates for desktop play. Minimum specifications and frame rates have not been benchmarked.
 
-**Scores stay in this browser.** Each difficulty starts with five fictional pilots to beat. Their scores never count as your personal best. Clearing site data removes your runs.
+| Component | Starting point · 720p | Recommended · 1080p |
+| --- | --- | --- |
+| CPU | 4 cores | 6 cores |
+| Memory | 8 GB | 16 GB |
+| Graphics | GeForce GTX 1050 / Radeon RX 560 | GeForce GTX 1660 / Radeon RX 5600 XT |
+| Browser | Current Edge or Chrome with WebGL | WebGL with hardware acceleration |
+| Free disk space | 500 MB | 1 GB |
 
-## Run the web version from a clone
+Keyboard and mouse recommended. Other operating systems and mobile devices have not been verified.
+
+<details>
+<summary>Run the web version from a clone</summary>
 
 Run the command below from the root of this repository, then open [HiveFall](http://127.0.0.1:8080/) in a desktop browser with WebGL enabled.
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
+
+</details>
 
 Contains flashing lights, sudden loud sounds and violence.
 
