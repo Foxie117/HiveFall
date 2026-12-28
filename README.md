@@ -36,6 +36,14 @@ Start a new campaign with checkpoints off and finish it in one run. Accuracy, cl
 
 **Scores stay in this browser.** Each difficulty starts with five fictional pilots to beat. Their scores never count as your personal best. Clearing site data removes your runs.
 
----
+## Play locally
 
-**Release status** · HiveFall is being prepared for release. This repository currently contains the project overview and logo.
+Run the command below from the root of this repository, then open [HiveFall](http://127.0.0.1:8080/) in a desktop browser with WebGL enabled.
+
+```sh
+python -m http.server 8080 --bind 127.0.0.1 --directory docs
+```
+
+Contains flashing lights, sudden loud sounds and violence.
+
+[Credits and notices](docs/licenses/NOTICES.txt) · [Arcade engine source](docs/licenses/doomgeneric-hivefall-source.zip) · [Shareware terms](docs/licenses/DOOM-Shareware.txt)

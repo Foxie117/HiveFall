@@ -1,0 +1,4 @@
+docs/** -text -filter -ident
+*.md text eol=lf
+logo.svg -text
+.gitattributes text eol=lf

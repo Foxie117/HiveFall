@@ -1,0 +1,45 @@
+HiveFall 09.0
+Credits and third-party notices / Авторы и сторонние материалы
+
+The © button in the main menu opens credits and licenses in English or Russian.
+В главном меню нажмите ©, чтобы открыть сведения об авторах и лицензиях.
+
+HiveFall
+  Project developed with Codex. English voices, sound and score for HiveFall
+  use OpenAI Sound and the HiveFall audio engine. The third-party components
+  below retain their respective notices and terms. No blanket open-source
+  license is granted for HiveFall or its original media by this package.
+
+Three.js r128
+  Copyright © 2010–2021 three.js authors. See three-MIT.txt.
+  https://github.com/mrdoob/three.js/tree/r128
+
+Exo 2
+  Copyright 2013 The Exo 2 Project Authors. See Exo2-OFL.txt.
+  https://github.com/googlefonts/Exo-2.0
+
+Universal Animation Library
+  Quaternius, Standard pack, CC0 1.0. Walk_Loop retargeted to the characters.
+  See Quaternius-CC0.txt.
+  https://quaternius.com/packs/universalanimationlibrary.html
+
+DOOM Shareware 1.9
+  © 1993–1994 id Software, Inc. Music by Bobby Prince.
+  This free game includes the unmodified shareware DOOM1.WAD. Its data is
+  subject to the separate terms in DOOM-Shareware.txt. No standalone
+  recordings of the cabinet music are included. Music is played directly
+  from the supplied data. Do not charge for receipt or use of the shareware.
+  https://sources.debian.org/src/doom-wad-shareware/1.9.fixed-4/debian/copyright/
+
+DOOM engine / Doomgeneric / Doomgeneric.js
+  id Software, Simon Howard, ozkl and contributors. JS port by grubbyplaya.
+  The HiveFall project adapted the worker, input, automatic respawn, status
+  and exit handling as of 28 December 2026. GNU GPL version 2. No warranty.
+  See engine-GPL-2.0.txt and doomgeneric-hivefall-source.zip in this folder.
+  Emscripten runtime attribution is in Emscripten-MIT.txt.
+  https://github.com/id-Software/DOOM
+  https://github.com/ozkl/doomgeneric
+  https://github.com/grubbyplaya/doomgenericjs/tree/99d7a55651b5f774e9b8911ef96e91a3652ef85f
+
+HiveFall is an independent project. The inclusion of third-party components
+does not imply endorsement or sponsorship by their authors.
