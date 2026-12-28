@@ -8,6 +8,12 @@
 
 <p align="center"><strong>A single-player sci-fi arcade shooter for the browser</strong></p>
 
+<p align="center">
+  <strong><a href="https://github.com/Foxie117/HiveFall/releases/download/v09.0/HiveFall.html">Download HiveFall.html</a></strong> &nbsp;·&nbsp; <a href="https://foxie117.github.io/HiveFall/#lang=en">Play on GitHub Pages (pending launch)</a> &nbsp;·&nbsp; <a href="https://github.com/Foxie117/HiveFall/releases/latest">Downloads</a>
+</p>
+
+Open **HiveFall.html** in a desktop browser with WebGL. The entire game runs offline. No installation or server required.
+
 ## Three short flashes
 
 The headlights of the last evacuation train on Kepler-9 blink three times. Lark knows the signal. Her little sister is still alive.
@@ -36,7 +42,7 @@ Start a new campaign with checkpoints off and finish it in one run. Accuracy, cl
 
 **Scores stay in this browser.** Each difficulty starts with five fictional pilots to beat. Their scores never count as your personal best. Clearing site data removes your runs.
 
-## Play locally
+## Run the web version from a clone
 
 Run the command below from the root of this repository, then open [HiveFall](http://127.0.0.1:8080/) in a desktop browser with WebGL enabled.
 
