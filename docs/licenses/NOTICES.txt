@@ -1,12 +1,13 @@
-HiveFall 09.0
+HiveFall 09.1
 Credits and third-party notices / Авторы и сторонние материалы
 
 The © button in the main menu opens credits and licenses in English or Russian.
 В главном меню нажмите ©, чтобы открыть сведения об авторах и лицензиях.
 
 HiveFall
-  Project developed with Codex. English voices, sound and score for HiveFall
-  use OpenAI Sound and the HiveFall audio engine. The third-party components
+  Project by Foxie117, developed with Codex. Voices, sounds and original score
+  use OpenAI Sound and the HiveFall audio engine. The alternate 8-bit score
+  uses original four-channel XM modules. The third-party components
   below retain their respective notices and terms. No blanket open-source
   license is granted for HiveFall or its original media by this package.
 

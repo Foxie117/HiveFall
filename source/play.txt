@@ -1,0 +1,81 @@
+HIVEFALL   /   09.1
+English below
+
+КЕПЛЕР-9  •  ЭВАКУАЦИЯ
+
+В последнем поезде 316 человек. Станция замолчала. Вы — Седьмой.
+Помогите Мире вывезти людей и выясните, кто ещё отвечает по рации.
+
+ЗАПУСК
+Распакуйте архив и откройте HiveFall.html в современном настольном
+браузере с поддержкой WebGL. Установка и интернет не нужны. При первом
+запуске дождитесь подготовки шейдеров в меню. Если браузер сообщил
+о сбое графики, закройте вкладку. Не запускайте несколько копий игры.
+
+ЗВУК И УПРАВЛЕНИЕ
+Озвучка английская. RU и EN меняют интерфейс и субтитры без перезапуска.
+Пройдите кампанию, чтобы открыть музыку «8 бит · XM» в настройках
+главного меню и 35 композиций [8bit] в галерее. Там их можно скачать.
+Полный список действий есть в меню «Управление». В бою цельтесь мышью,
+стреляйте левой кнопкой. R перезаряжает оружие, Q меняет его.
+P ставит игру на паузу, M переключает звук, F включает полный экран.
+
+В игровом автомате двигайтесь и поворачивайте стрелками, стреляйте
+пробелом или X. E открывает дверь, Shift включает бег. Удерживайте B,
+чтобы открыть грузовую дверь в HiveFall без бонуса за автомат.
+
+РЕКОРДЫ
+Ромбом отмечены стартовые рекорды пяти вымышленных пилотов на каждой
+сложности. Их можно побить. Личный рекорд учитывает только ваши очки.
+Для зачёта начните новую игру и пройдите кампанию на одной сложности
+с выключенными контрольными точками. С ними можно играть вне зачёта.
+Главы для тренировки открываются по мере прохождения кампании.
+Если выйти в меню без контрольных точек, кнопка «Продолжить» вернёт
+к началу текущей главы вне зачёта. Рекорды и настройки
+хранятся в текущем браузере. При смене профиля, переносе файла
+или очистке данных браузера они могут оказаться недоступны.
+
+В игре есть яркие вспышки, резкие звуки, сцены нападения и гибели.
+Кнопка © в меню открывает сведения об авторах, лицензии и исходники
+движка автомата. Сохраните папку licenses при бесплатной раздаче.
+
+─────────────────────────────────────────────────────────────────────
+
+KEPLER-9  •  EVACUATION
+
+There are 316 people on the last train. The station has gone silent.
+You're Seven. Help Mira get them out and find out who is still
+answering the radio.
+
+START
+Extract the archive and open HiveFall.html in a modern desktop browser
+with WebGL. No installation or internet connection is needed. Wait for
+shader preparation to finish in the menu before starting. Close the tab
+if your browser reports a graphics failure. Run one copy at a time.
+
+AUDIO AND CONTROLS
+Voices are in English. RU and EN switch the interface and subtitles.
+Finish the campaign to unlock 8-bit music in the main menu settings.
+The gallery then offers 35 tracks marked [8bit] with XM downloads.
+Open Controls for each mode. In combat, aim with the mouse, fire
+with the left button, reload with R and switch weapons with Q.
+P pauses the game, M toggles sound and F toggles full screen.
+
+On the arcade cabinet, use the arrows to move and turn, Space or X to
+fire, E to open a door and Shift to run. Hold B to open the freight
+door in HiveFall without earning the arcade bonus.
+
+SCORES
+Diamonds mark five fictional pilots on each difficulty. Beat their
+scores to move up the table. Only your runs count toward your best.
+Start a new game and finish the campaign on one difficulty with
+checkpoints off to qualify. Checkpoint runs and chapter practice
+are unranked. Finish a chapter in the campaign to unlock practice.
+When you leave a run without checkpoints, Continue restarts that
+chapter outside the rankings. Scores and preferences are local.
+Switching profiles, moving this file or clearing browser data may make
+them inaccessible.
+
+Contains flashing lights, sudden sounds, violence and character deaths.
+Open © in the menu for credits, licenses and arcade engine source.
+Keep the licenses folder with any free distribution.
